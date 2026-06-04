@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>THE E-MILLENIAL STORE</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+                <div class="site-branding">
+                   <img src="EMS.svg" alt="E-Millenial Store logo" class="logo" />
+                </div>
+                <nav class="site-nav">
+                    <ul>
+                        <li><a href="#intro">Intro</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                    </ul>
+                </nav>
+                <button class="cart-button" aria-label="View cart">
+                    <img src="cart.svg" alt="Cart icon" />
+                    <span>Cart</span>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section id="intro" class="intro-section">
+                <div class="container intro-grid">
+                    <div class="intro-copy">
+                        <h1>THE E-MILLENIAL STORE</h1>
+                        <a href="#shop" class="button button-primary">Shop Now</a>
+                    </div>
+                    <div class="intro-image">
+                        <img src="heroImage.png" alt="E-Millenial store hero" />
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about-section">
+                <div class="container content-block">
+                    <div class="section-heading">
+                        <p>
+                            E-Millenial Store is an hypothetical oline store for  we beleieve every 'MIllenial'or 'Gen-Z' should have today. We've got mobile phones,laptops, smart watches, and more - all designed to fit seamlessly into your modern lifestyle.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="shop" class="products-section">
+                <div class="container content-block">
+                    <div class="section-heading">
+                        <h2>OUR GADGTS</h2>
+                        <p>Explore our product gallery and find something fresh for your daily routine.</p>
+                    </div>
+                    <div class="product-grid">
+                        <article class="product-card">
+                            <img src="product1.png" alt="Minimal Everyday Bag" />
+                            <div class="product-details">
+                                <h3>Minimal Everyday Bag</h3>
+                                    <p class="price">₵42</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="1" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <img src="product2.png" alt="Wireless Earbuds" />
+                            <div class="product-details">
+                                <h3>Wireless Earbuds</h3>
+                                <p class="price">₵69</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="2" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <img src="product3.png" alt="Smart Notebook" />
+                            <div class="product-details">
+                                <h3>Smart Notebook</h3>
+                                <p class="price">₵28</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="3" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <img src="product4.png" alt="Compact Speaker" />
+                            <div class="product-details">
+                                <h3>Compact Speaker</h3>
+                                <p class="price">₵55</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="4" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <img src="product5.png" alt="Daily Journal" />
+                            <div class="product-details">
+                                <h3>Daily Journal</h3>
+                                <p class="price">₵25</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="5" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <img src="product6.png" alt="Travel Tech Kit" />
+                            <div class="product-details">
+                                <h3>Travel Tech Kit</h3>
+                                <p class="price">₵78</p>
+                                <button class="button button-secondary cart-action-button" data-product-id="6" type="button">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="modal-overlay cart-modal hidden" id="cart-modal">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <div>
+                        <h2>Shopping Cart</h2>
+                        <p class="modal-subtitle">Review items, update quantities, and complete checkout.</p>
+                    </div>
+                    <button class="modal-close" type="button" aria-label="Close cart">×</button>
+                </div>
+                <div class="modal-body">
+                    <section class="cart-section">
+                        <h3>Cart items</h3>
+                        <div class="cart-items"></div>
+                    </section>
+                    <aside class="cart-sidebar">
+                        <section class="cart-panel user-details">
+                            <h3>User details</h3>
+                            <form id="user-form" novalidate>
+                                <div class="form-group">
+                                    <label for="customer-name">Name</label>
+                                    <input id="customer-name" name="name" type="text" placeholder="Your name" required />
+                                    <span class="error-message" id="name-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customer-email">Email</label>
+                                    <input id="customer-email" name="email" type="email" placeholder="you@example.com" required />
+                                    <span class="error-message" id="email-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customer-phone">Phone</label>
+                                    <input id="customer-phone" name="phone" type="tel" placeholder="08012345678" required />
+                                    <span class="error-message" id="phone-error"></span>
+                                </div>
+                            </form>
+                        </section>
+                        <section class="cart-panel total-panel">
+                            <h3>Total amount</h3>
+                            <p class="total-amount">₵0.00</p>
+                        </section>
+                        <section class="cart-panel action-panel">
+                            <button type="button" class="button button-secondary continue-shopping">Continue Shopping</button>
+                            <button type="button" class="button button-primary checkout-button">Checkout</button>
+                        </section>
+                    </aside>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-overlay summary-modal hidden" id="summary-modal">
+            <div class="modal-card summary-card">
+                <h2>Purchase Complete</h2>
+                <p class="summary-message"></p>
+                <section class="summary-list">
+                    <h3>Order summary</h3>
+                    <ul class="order-summary"></ul>
+                </section>
+                <button type="button" class="button button-primary close-summary">Ok</button>
+            </div>
+        </div>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div class="footer-brand">E-MILLENIAL</div>
+                <div class="footer-copy">Designed for modern shopping with a clean and responsive product gallery.</div>
+            </div>
+        </footer>
+
+            <script src="https://js.paystack.co/v1/inline.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
